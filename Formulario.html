@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Aventureiro</title>
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<h2 align="center">Cadastro De Aventureiro</h2>
+    <form>
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+
+        <p>Nome: 
+        <input type="text" required placeholder="Digite seu nome"></p>
+
+         <p>Idade: 
+            <input type="number">
+        </p>
+
+        <p>Data de Nascimento: 
+            <input type="date">
+        </p>
+
+        <p>Email:
+            <input type="email" required>
+        </p>
+
+        <p>Senha: 
+            <input type="password" maxlength="16"> 
+        </p>
+        <fieldset>
+
+        <!--Sobre o usuario-->
+        <fieldset>
+            <legend>Aventura Favorita</legend>
+            <select>
+                <option>Luta contra o Rei Gelado</option>
+                <option>Aventuras com Marceline</option>
+                <option>Desafios mágicos</option>
+                <option>Explorar reinos</option>
+            </select>
+        </fieldset>
+
+        <!--Opções de reinos-->
+        <fieldset>
+            <legend>Escolha seu Reino</legend>
+            <input type="radio" name="reino" required>Reino Gelado<br>
+            <input type="radio" name="reino">Reino de Fogo<br>
+            <input type="radio" name="reino">Reino de Gosma<br>
+            <input type="radio" name="reino">Condado Limão<br>
+            <input type="radio" name="reino">Reino Doce<br>
+            <input type="radio" name="reino">Terra de Grama<br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Opinião: Deixe registrado seu episódio favorito</legend>
+            <textarea rows="5" cols="30"></textarea>
+        </fieldset>
+        
+        
+
+     <fieldset>
+        <legend>Termos</legend>
+     <input type="checkbox" required>Aceito os termos
+
+    </fieldset>
+
+    <br>
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Limpar">
+
+    <br><br>
+
+    <video src="./Videos/vlipsy-adventure-time-so-much-talent-here-today-KuWEp842.mp4" width="300" height="300" controls>INTRO</video>
+    <a href="./index.html">Acessar Inicio</a>
+</body>
+</html>
